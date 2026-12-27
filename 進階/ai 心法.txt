@@ -1,0 +1,29 @@
+快取
+一般 xxx
+指定式 http://ccc vvv
+連接式 xxx zyayy
+reference fix
+open multi project let ai run(adv)
+
+update by updated_at
+schedule queue 
+小JOB queue
+增量同步(mp)
+更新時間同步
+游標同步
+upsert retry
+short schedule direct run(maybe error lock)
+log(already use or history)
+動態欄位
+mysql clickhouse 游標同步
+
+ex：尚域公司( 競業條款
+巡檢
+抵用劵
+毛寵
+抽獎
+發獎
+clickhouse
+匯入
+bebit
+zyo
