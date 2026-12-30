@@ -55,6 +55,9 @@ fb幹話集
 AV陪伴史
 hahaha笑話集
 
+mcp,skill,redis,svn,git...etc
+
+上線流程git
 
 工程師經驗
 
